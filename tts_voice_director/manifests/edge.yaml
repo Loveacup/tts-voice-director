@@ -1,0 +1,43 @@
+provider: edge
+adapter: edge_ssml
+type: command
+languages:
+  - zh-CN
+  - en-US
+capabilities:
+  ssml: true
+  instruction_control: false
+  emotion_control: false
+  prosody_control: true
+  emphasis: true
+  streaming: false
+  low_latency: true
+constraints:
+  max_text_chars: 4000
+  artifact_risk: low
+routing:
+  priority: 100
+  stable: true
+  realtime_fit: high
+voices:
+  - id: zh-CN-XiaoxiaoNeural
+    display: Xiaoxiao Neural
+    language: zh-CN
+    gender: female
+    tone_fit: [calm, warm, neutral]
+    tags: [general, formal_report, comfort]
+    artifact_risk: []
+  - id: zh-CN-YunxiNeural
+    display: Yunxi Neural
+    language: zh-CN
+    gender: male
+    tone_fit: [calm, serious, neutral]
+    tags: [narrative, technical_explanation, formal_report]
+    artifact_risk: []
+  - id: zh-CN-XiaoyiNeural
+    display: Xiaoyi Neural
+    language: zh-CN
+    gender: female
+    tone_fit: [warm, excited, calm]
+    tags: [good_news, comfort, general]
+    artifact_risk: []

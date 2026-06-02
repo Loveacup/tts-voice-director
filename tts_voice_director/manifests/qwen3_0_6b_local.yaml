@@ -1,0 +1,62 @@
+provider: qwen3_0_6b_local
+adapter: plain_text_command
+type: local_command
+languages:
+  - zh-CN
+  - en-US
+capabilities:
+  ssml: false
+  instruction_control: false
+  emotion_control: false
+  prosody_control: false
+  emphasis: false
+  streaming: false
+  low_latency: false
+constraints:
+  model: Qwen3-TTS-0.6B
+  no_model_download: true
+  artifact_risk:
+    - start_noise
+  notes:
+    - 0.6B local path is fallback only for MVP.
+    - Prior testing found start-of-audio artifact risk and slow cold starts.
+routing:
+  priority: 20
+  stable: false
+  realtime_fit: low
+voices:
+  - id: Serena
+    display: Serena
+    language: zh-CN
+    gender: female
+    tone_fit: [calm, neutral]
+    tags: [fallback, general]
+    artifact_risk: [start_noise]
+  - id: Sofia
+    display: Sofia
+    language: zh-CN
+    gender: female
+    tone_fit: [warm, neutral]
+    tags: [fallback, general]
+    artifact_risk: [start_noise]
+  - id: Vivian
+    display: Vivian
+    language: zh-CN
+    gender: female
+    tone_fit: [calm, warm]
+    tags: [fallback, general]
+    artifact_risk: [start_noise]
+  - id: Mia
+    display: Mia
+    language: zh-CN
+    gender: female
+    tone_fit: [neutral]
+    tags: [fallback, general]
+    artifact_risk: [start_noise]
+  - id: Azia
+    display: Azia
+    language: zh-CN
+    gender: female
+    tone_fit: [neutral]
+    tags: [fallback, general]
+    artifact_risk: [start_noise]
